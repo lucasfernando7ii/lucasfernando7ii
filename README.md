@@ -1,9 +1,9 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=180&section=header&text=Lucas%20Fernando&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Full%20Stack%20Developer%20%E2%80%A2%20Laravel%20%E2%80%A2%20Next.js%20%E2%80%A2%20Shopify&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=180&section=header&text=Lucas%20Fernando&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Full%20Stack%20Developer%20%E2%80%A2%20Laravel%20%E2%80%A2%20API%20Integrations%20%E2%80%A2%20Shopify&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 
 <div align="center">
 
 <a href="https://github.com/lucasfernando7ii">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=Full+stack+dev+na+Yever;APIs+em+Laravel+%26+PHP;Pain%C3%A9is+em+Next.js+%2B+TypeScript;Integra%C3%A7%C3%B5es+Shopify+%2B+Checkout" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=Full+stack+dev+na+Yever;APIs+em+Laravel+%26+PHP;APIs+REST+%26+integra%C3%A7%C3%B5es+externas;Integra%C3%A7%C3%B5es+Shopify+%2B+Checkout" alt="Typing SVG" />
 </a>
 
 <br/><br/>
