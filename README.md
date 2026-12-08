@@ -9,10 +9,6 @@
 <br/><br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-fernando-096b9022b/)
-<!-- Preencha e descomente quando tiver os links certos:
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/SEU_ID)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL)
--->
 ![Profile views](https://komarev.com/ghpvc/?username=lucasfernando7ii&style=for-the-badge&color=7aa2f7&label=VISITAS)
 
 </div>
@@ -32,7 +28,6 @@ Desenvolvedor **full stack com foco em back-end** na **[Yever](https://yever.com
 **Projetos paralelos**
 
 - 🪝 **V4 Hooks:** plataforma para capturar, inspecionar e reenviar webhooks em tempo real (Laravel + Reverb)
-- 🧩 **Checkout Checker:** extensão de Chrome que identifica qual checkout uma loja Shopify utiliza
 - 🦊 **[FoxGlass](https://github.com/lucasfernando7ii/foxglass):** tema open source em Python para a Turing Smart Screen
 
 > *Código limpo, integrações confiáveis e soluções escaláveis alinhadas ao negócio.*
@@ -45,7 +40,7 @@ Desenvolvedor **full stack com foco em back-end** na **[Yever](https://yever.com
 <img src="https://skillicons.dev/icons?i=php,laravel,mysql,redis,python&theme=dark" alt="Back-end" />
 
 **Front-end**<br/>
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,vue,js&theme=dark" alt="Front-end" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,js&theme=dark" alt="Front-end" />
 
 **Ferramentas**<br/>
 <img src="https://skillicons.dev/icons?i=docker,aws,postman,git,github,linux&theme=dark" alt="Ferramentas" />
