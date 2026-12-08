@@ -1,9 +1,9 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=180&section=header&text=Lucas%20Fernando&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Back-end%20Developer%20%E2%80%A2%20PHP%20%E2%80%A2%20Laravel%20%E2%80%A2%20Integra%C3%A7%C3%B5es&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=180&section=header&text=Lucas%20Fernando&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Full%20Stack%20Developer%20%E2%80%A2%20Laravel%20%E2%80%A2%20Next.js%20%E2%80%A2%20Shopify&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 
 <div align="center">
 
 <a href="https://github.com/lucasfernando7ii">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=Dev+back-end+na+Yever;Integra%C3%A7%C3%B5es+Shopify+%2B+Checkout;Microservi%C3%A7os+em+PHP+%26+Laravel;Performance%2C+experi%C3%AAncia+e+qualidade" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=Full+stack+dev+na+Yever;APIs+em+Laravel+%26+PHP;Pain%C3%A9is+em+Next.js+%2B+TypeScript;Integra%C3%A7%C3%B5es+Shopify+%2B+Checkout" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -19,28 +19,36 @@
 
 ## 👨‍💻 Sobre mim
 
-Atuo como **desenvolvedor back-end na [Yever](https://yever.com.br)**, focado em integrações entre lojas **Shopify** e o checkout da plataforma.
+Desenvolvedor **full stack com foco em back-end** na **[Yever](https://yever.com.br)**, plataforma de checkout para e-commerce. Atuo de ponta a ponta no produto: da API em **Laravel** aos painéis administrativos e de lojistas em **Next.js + TypeScript**, com foco na integração entre lojas **Shopify** e o checkout.
 
-- 🔌 Análise e correção da implementação do script de checkout
-- 🧪 Validação de dados via Postman e consultas ao banco
-- 🛡️ Garantia de estabilidade e do correto funcionamento do fluxo de compra
-- 🤖 Desenvolvimento de um assistente virtual para a plataforma
-- 📚 Estudando **PHP para microserviços**, evoluindo em **Laravel**, **Vue.js** e **Java**
+**No dia a dia**
 
-> *Buscando soluções escaláveis, eficientes e alinhadas às necessidades do negócio.*
+- 🛒 **Integrações Shopify:** sincronização de pedidos, endereços de entrega e configurações nativas da loja com o checkout
+- 📊 **Risco e financeiro:** métricas de chargeback e indicadores de risco que apoiam a análise de saques
+- 🖥️ **Painéis em Next.js:** telas de configuração de loja, filtros e buscas otimizadas pela API
+- 🔍 **Investigação de produção:** diagnóstico de falhas no fluxo de compra com SQL, logs e testes de API
+- 🤖 **IA e automação:** agentes e workflows com n8n para suporte e geração de relatórios
+
+**Projetos paralelos**
+
+- 🪝 **V4 Hooks:** plataforma para capturar, inspecionar e reenviar webhooks em tempo real (Laravel + Reverb)
+- 🧩 **Checkout Checker:** extensão de Chrome que identifica qual checkout uma loja Shopify utiliza
+- 🦊 **[FoxGlass](https://github.com/lucasfernando7ii/foxglass):** tema open source em Python para a Turing Smart Screen
+
+> *Código limpo, integrações confiáveis e soluções escaláveis alinhadas ao negócio.*
 
 ## 🛠️ Tecnologias
 
 <div align="center">
 
 **Back-end**<br/>
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,java,python&theme=dark" alt="Back-end" />
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,redis,python&theme=dark" alt="Back-end" />
 
 **Front-end**<br/>
-<img src="https://skillicons.dev/icons?i=vue,js,html,css&theme=dark" alt="Front-end" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,vue,js&theme=dark" alt="Front-end" />
 
 **Ferramentas**<br/>
-<img src="https://skillicons.dev/icons?i=docker,postman,git,github,linux,vscode&theme=dark" alt="Ferramentas" />
+<img src="https://skillicons.dev/icons?i=docker,aws,postman,git,github,linux&theme=dark" alt="Ferramentas" />
 
 </div>
 
