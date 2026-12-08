@@ -23,11 +23,11 @@ Desenvolvedor **full stack com foco em back-end** na **[Yever](https://yever.com
 
 **No dia a dia**
 
-- 🛒 **Integrações Shopify:** sincronização de pedidos, endereços de entrega e configurações nativas da loja com o checkout
-- 📊 **Risco e financeiro:** métricas de chargeback e indicadores de risco que apoiam a análise de saques
-- 🖥️ **Painéis em Next.js:** telas de configuração de loja, filtros e buscas otimizadas pela API
-- 🔍 **Investigação de produção:** diagnóstico de falhas no fluxo de compra com SQL, logs e testes de API
-- 🤖 **IA e automação:** agentes e workflows com n8n para suporte e geração de relatórios
+- 🧠 **Análise e desenvolvimento de tasks:** levantamento de requisitos, entendimento da regra de negócio e entrega de features e melhorias contínuas na plataforma
+- 🛒 **E-commerce Shopify:** integração de lojas Shopify com o checkout, garantindo a consistência de pedidos, clientes e dados de entrega
+- 🔗 **APIs e integrações externas:** desenvolvimento e manutenção de APIs REST e integrações com gateways de pagamento, webhooks e serviços de terceiros
+- 🖥️ **Front-end em Next.js:** construção e evolução dos painéis administrativos e de lojistas
+- 🔍 **Suporte técnico e diagnóstico:** investigação de falhas no fluxo de compra com SQL, logs e testes de API
 
 **Projetos paralelos**
 
