@@ -50,8 +50,8 @@ Atuo como **desenvolvedor back-end na [Yever](https://yever.com.br)**, focado em
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lucasfernando7ii&theme=tokyonight" width="100%" alt="Contribuições" />
 
-<img height="170" src="https://github-readme-mwendwa.vercel.app/api?username=lucasfernando7ii&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-mwendwa.vercel.app/api/top-langs/?username=lucasfernando7ii&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8" alt="Top Languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lucasfernando7ii&theme=tokyonight" alt="GitHub Stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lucasfernando7ii&theme=tokyonight" alt="Top Languages" />
 
 <img src="https://streak-stats.demolab.com?user=lucasfernando7ii&theme=tokyonight&hide_border=true&border_radius=12&locale=pt_BR" alt="GitHub Streak" />
 
